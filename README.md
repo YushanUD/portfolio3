@@ -1,6 +1,6 @@
-# Hi, I'm (your name) 👋
+# Hi, I'm Yushan 👋
 
-**(Your major) student · Future data analyst**
+**MIS student · Future data analyst**
 
 <!-- Mission 3: put your photo on the line below. -->
 (Your photo goes here.)
@@ -17,7 +17,7 @@
 | Skill | My level (1–5) |
 | --- | --- |
 | Excel | 3 |
-| Python | 1 |
+| Python | 5 |
 | Data visualization | 2 |
 | Machine learning | 1 |
 | Presenting to a team | 3 |
