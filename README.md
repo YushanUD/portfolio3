@@ -3,7 +3,8 @@
 **MIS student · Future data analyst**
 
 <!-- Mission 3: put your photo on the line below. -->
-(Your photo goes here.)
+<img width="200" alt="no_pr2" src="https://github.com/user-attachments/assets/6a8c2b31-af71-43d9-8e6b-02a4d686d537" />
+
 
 ## About me
 
