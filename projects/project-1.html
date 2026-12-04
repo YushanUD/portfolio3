@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Predicting Which Customers Will Leave | Yushan Liu</title>
+  <style>
+    :root {
+      --bg: #f5f7f9;
+      --surface: #ffffff;
+      --text: #1f2933;
+      --muted: #5b6770;
+      --accent: #2f6f7e;
+      --accent-soft: #e3eff1;
+      --border: #d9e1e6;
+      --radius: 12px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: "Segoe UI", system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Header */
+    header {
+      background: linear-gradient(135deg, #1f4e5a 0%, #2f6f7e 100%);
+      color: #ffffff;
+      padding: 56px 0 48px;
+    }
+
+    .back-link {
+      display: inline-block;
+      color: #ffffff;
+      opacity: 0.9;
+      font-size: 0.95rem;
+      margin-bottom: 24px;
+    }
+
+    .back-link:hover {
+      opacity: 1;
+      text-decoration: underline;
+    }
+
+    header h1 {
+      font-size: 2.4rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      line-height: 1.2;
+    }
+
+    /* Sections */
+    main {
+      padding: 48px 0;
+    }
+
+    .cards {
+      display: grid;
+      gap: 20px;
+    }
+
+    /* Card style, matching the homepage */
+    .item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+    }
+
+    .item-title {
+      font-size: 1.1rem;
+      font-weight: 600;
+      color: var(--accent);
+      margin-bottom: 8px;
+      letter-spacing: -0.01em;
+    }
+
+    .item p {
+      color: var(--text);
+    }
+
+    .item-meta {
+      color: var(--muted);
+    }
+
+    /* Tags, matching the homepage skills */
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .tag {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid #c5dde2;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.92rem;
+      font-weight: 500;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      padding: 24px 0 32px;
+      border-top: 1px solid var(--border);
+    }
+
+    @media (max-width: 640px) {
+      header { padding: 40px 0 36px; }
+      header h1 { font-size: 1.9rem; }
+      main { padding: 36px 0; }
+      .item { padding: 18px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <a class="back-link" href="../index.html">← Back to my portfolio</a>
+      <h1>Predicting Which Customers Will Leave</h1>
+    </div>
+  </header>
+
+  <main>
+    <div class="container cards">
+
+      <div class="item">
+        <div class="item-title">The business question</div>
+        <p>Which SignalBay Wireless customers are likely to cancel?</p>
+      </div>
+
+      <div class="item">
+        <div class="item-title">The data</div>
+        <p>2,400 practice customers with their contract, monthly charge and support calls.</p>
+      </div>
+
+      <div class="item">
+        <div class="item-title">What I did</div>
+        <p>I trained a decision tree in Python to sort customers into "stay" and "leave".</p>
+      </div>
+
+      <div class="item">
+        <div class="item-title">What I found</div>
+        <p>Customers on month-to-month contracts who call support often are the most likely to leave.</p>
+      </div>
+
+      <div class="item">
+        <div class="item-title">Why it matters</div>
+        <p>The company can call these customers first and fix their problems before they cancel.</p>
+      </div>
+
+      <div class="item">
+        <div class="item-title">Tools</div>
+        <div class="tags">
+          <span class="tag">Python</span>
+          <span class="tag">pandas</span>
+          <span class="tag">scikit-learn</span>
+        </div>
+      </div>
+
+    </div>
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Yushan Liu</p>
+    </div>
+  </footer>
+
+</body>
+</html>
