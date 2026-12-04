@@ -1,0 +1,393 @@
+<!DOCTYPE html>
+<!--
+  Notes for the owner:
+  1. The résumé does not include a LinkedIn URL. Replace the href="#" in the Contact section with your profile link.
+  2. The headline uses the title from your résumé. Change it if you want to present yourself as a student or job seeker.
+  3. The project cards have no descriptions because the résumé does not describe these projects.
+-->
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yushan Liu | Business Analytics Portfolio</title>
+  <style>
+    :root {
+      --bg: #f5f7f9;
+      --surface: #ffffff;
+      --text: #1f2933;
+      --muted: #5b6770;
+      --accent: #2f6f7e;
+      --accent-soft: #e3eff1;
+      --border: #d9e1e6;
+      --radius: 12px;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      font-family: "Segoe UI", system-ui, -apple-system, Roboto, Helvetica, Arial, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+
+    .container {
+      max-width: 960px;
+      margin: 0 auto;
+      padding: 0 20px;
+    }
+
+    /* Header */
+    header {
+      background: linear-gradient(135deg, #1f4e5a 0%, #2f6f7e 100%);
+      color: #ffffff;
+      padding: 56px 0 48px;
+    }
+
+    .hero {
+      display: flex;
+      align-items: center;
+      gap: 32px;
+    }
+
+    .hero img {
+      width: 160px;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 50%;
+      border: 4px solid rgba(255, 255, 255, 0.85);
+      flex-shrink: 0;
+      background: #ffffff;
+    }
+
+    .hero h1 {
+      font-size: 2.4rem;
+      font-weight: 700;
+      letter-spacing: -0.02em;
+      margin-bottom: 8px;
+    }
+
+    .headline {
+      font-size: 1.1rem;
+      opacity: 0.92;
+    }
+
+    /* Sections */
+    section {
+      padding: 48px 0;
+    }
+
+    section + section {
+      border-top: 1px solid var(--border);
+    }
+
+    h2 {
+      font-size: 1.5rem;
+      color: var(--accent);
+      margin-bottom: 20px;
+      letter-spacing: -0.01em;
+    }
+
+    p { margin-bottom: 12px; }
+
+    /* Experience and education */
+    .item {
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 20px 24px;
+      margin-bottom: 16px;
+    }
+
+    .item-header {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      gap: 4px 16px;
+      margin-bottom: 8px;
+    }
+
+    .item-title {
+      font-weight: 600;
+      font-size: 1.05rem;
+    }
+
+    .item-meta {
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
+
+    .item ul {
+      margin: 8px 0 0 20px;
+      color: var(--text);
+    }
+
+    .item li { margin-bottom: 6px; }
+
+    /* Skills */
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+
+    .tag {
+      background: var(--accent-soft);
+      color: var(--accent);
+      border: 1px solid #c5dde2;
+      padding: 6px 14px;
+      border-radius: 999px;
+      font-size: 0.92rem;
+      font-weight: 500;
+    }
+
+    /* Projects */
+    .cards {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 20px;
+    }
+
+    .card {
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+      background: var(--surface);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 24px;
+      color: var(--text);
+      transition: transform 0.15s ease, box-shadow 0.15s ease, border-color 0.15s ease;
+      min-height: 120px;
+    }
+
+    .card:hover,
+    .card:focus-visible {
+      transform: translateY(-3px);
+      box-shadow: 0 8px 20px rgba(31, 78, 90, 0.12);
+      border-color: var(--accent);
+      text-decoration: none;
+      outline: none;
+    }
+
+    .card-title {
+      font-weight: 600;
+      font-size: 1.1rem;
+      color: var(--accent);
+    }
+
+    .card-link {
+      margin-top: 16px;
+      font-size: 0.9rem;
+      color: var(--muted);
+    }
+
+    /* Contact */
+    .contact-link {
+      display: inline-block;
+      background: var(--accent);
+      color: #ffffff;
+      padding: 12px 22px;
+      border-radius: 8px;
+      font-weight: 600;
+      transition: background 0.15s ease;
+    }
+
+    .contact-link:hover {
+      background: #245966;
+      text-decoration: none;
+    }
+
+    footer {
+      text-align: center;
+      color: var(--muted);
+      font-size: 0.85rem;
+      padding: 24px 0 32px;
+      border-top: 1px solid var(--border);
+    }
+
+    /* Mobile */
+    @media (max-width: 640px) {
+      header { padding: 40px 0 36px; }
+
+      .hero {
+        flex-direction: column;
+        text-align: center;
+        gap: 20px;
+      }
+
+      .hero img {
+        width: 128px;
+        height: 128px;
+      }
+
+      .hero h1 { font-size: 1.9rem; }
+
+      .headline { font-size: 1rem; }
+
+      section { padding: 36px 0; }
+
+      .item { padding: 18px 18px; }
+
+      .item ul { margin-left: 18px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container hero">
+      <img src="https://github.com/user-attachments/assets/6a8c2b31-af71-43d9-8e6b-02a4d686d537" alt="Photo of Yushan Liu">
+      <div>
+        <h1>Yushan Liu</h1>
+        <p class="headline">Assistant Professor of Business Analytics, Operations and Information Technology</p>
+      </div>
+    </div>
+  </header>
+
+  <main>
+
+    <section id="about">
+      <div class="container">
+        <h2>About me</h2>
+        <p>I am an Assistant Professor of Business Analytics, Operations and Information Technology at the University of Delaware. I hold a Ph.D. in Business Technology Management and Management Information Systems from Concordia University, and I have taught courses in data and analytics, advanced machine learning, and business programming.</p>
+        <p>Before academia, I worked as an electronic engineer and project manager, where I designed a machine vision system in C++ and led the development of an automated machine used in Long March launch vehicles.</p>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="container">
+        <h2>Experience</h2>
+
+        <div class="item">
+          <div class="item-header">
+            <span class="item-title">Assistant Professor, University of Delaware</span>
+            <span class="item-meta">Aug 2024 – Present · Newark, USA</span>
+          </div>
+          <p class="item-meta">Courses: MISY 225 Introduction to Programming for Business Applications; MISY 430 Systems Analysis and Implementation; MISY 408 Data &amp; Analytics; BANA 409 Advanced Machine Learning</p>
+        </div>
+
+        <div class="item">
+          <div class="item-header">
+            <span class="item-title">Visiting Assistant Professor, State University of New York at Plattsburgh</span>
+            <span class="item-meta">Aug 2023 – Aug 2024 · Plattsburgh, USA</span>
+          </div>
+          <p class="item-meta">Courses: MIS 275 Business Applications &amp; Information Systems; MGM 350 Introduction to Mathematical Modeling in Business; MSA 540 Data and Text Mining; MSA 575 Social Media Analytics</p>
+        </div>
+
+        <div class="item">
+          <div class="item-header">
+            <span class="item-title">Part-time Lecturer, Concordia University</span>
+            <span class="item-meta">Sep 2020 – Dec 2022 · Montreal, Canada</span>
+          </div>
+          <p class="item-meta">Course: BTM 380 Introduction to Business Application Development</p>
+        </div>
+
+        <div class="item">
+          <div class="item-header">
+            <span class="item-title">Electronic Engineer &amp; Project Manager, Beijing Institute of Space Launch Technology</span>
+            <span class="item-meta">Jul 2010 – Mar 2015 · Beijing, China</span>
+          </div>
+          <ul>
+            <li>Designed a machine vision system in C++ that captures, optimizes and recognizes images of the collimator window and tracks its motion, with a success rate above 99.9%, including in extreme conditions.</li>
+            <li>Coordinated the design and administration of an automatic machine built on this software, covering research, development, manufacturing and testing. The machine is now used in Long March series launch vehicles.</li>
+            <li>Took part in designing and producing an optical system that simulates starlight and emits parallel light.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="education">
+      <div class="container">
+        <h2>Education</h2>
+
+        <div class="item">
+          <div class="item-header">
+            <span class="item-title">Ph.D. in Business Technology Management / Management Information Systems</span>
+            <span class="item-meta">May 2023</span>
+          </div>
+          <p class="item-meta">Concordia University, Montreal, Canada</p>
+        </div>
+
+        <div class="item">
+          <div class="item-header">
+            <span class="item-title">M.Eng. in Optical Engineering</span>
+            <span class="item-meta">Jul 2010</span>
+          </div>
+          <p class="item-meta">Beijing Institute of Technology, Beijing, China</p>
+        </div>
+
+        <div class="item">
+          <div class="item-header">
+            <span class="item-title">B.Eng. in Electronic Science &amp; Technology</span>
+            <span class="item-meta">Jun 2008</span>
+          </div>
+          <p class="item-meta">Beijing Institute of Technology, Beijing, China</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="container">
+        <h2>Skills</h2>
+        <div class="tags">
+          <span class="tag">Business Analytics</span>
+          <span class="tag">Data Science</span>
+          <span class="tag">Statistics</span>
+          <span class="tag">Information Systems</span>
+          <span class="tag">Business Intelligence</span>
+          <span class="tag">Human-Computer Interaction</span>
+          <span class="tag">Artificial Intelligence</span>
+          <span class="tag">Python</span>
+          <span class="tag">R</span>
+          <span class="tag">SQL</span>
+          <span class="tag">C#</span>
+          <span class="tag">C++</span>
+          <span class="tag">SPSS</span>
+          <span class="tag">SAS</span>
+          <span class="tag">AMOS</span>
+          <span class="tag">MATLAB</span>
+          <span class="tag">LabVIEW</span>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects">
+      <div class="container">
+        <h2>My projects</h2>
+        <div class="cards">
+          <a class="card" href="projects/project-1.html">
+            <span class="card-title">My first project</span>
+            <span class="card-link">View project →</span>
+          </a>
+          <a class="card" href="projects/project-2.html">
+            <span class="card-title">My second project</span>
+            <span class="card-link">View project →</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <h2>Contact</h2>
+        <!-- Replace # with your LinkedIn profile URL -->
+        <a class="contact-link" href="#" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>&copy; 2026 Yushan Liu</p>
+    </div>
+  </footer>
+
+</body>
+</html>
